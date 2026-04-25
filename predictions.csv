@@ -1,0 +1,54 @@
+Team1,Team2,Comment1,Comment2,Sentiment1,Sentiment2,Prediction,Confidence
+Barcelona,Real Madrid,great energy,slow defense,0.7351,0.128,Real Madrid,0.5146439544673439
+Atletico Madrid,Barcelona,i feel they will win,i wish they lose,0.5859,0.0,Barcelona,0.6289323959070762
+Barcelona,Real Madrid,good game,best game,0.4404,0.6369,Real Madrid,0.5128379834011868
+Alaves,Getafe,good,bad,0.4404,-0.5423,Draw,0.6249504585468292
+Barcelona,Barcelona,good,Bad,0.4404,-0.5423,Barcelona,0.4352280068223549
+Barcelona,Barcelona,good,Bad,0.4404,-0.5423,Barcelona,0.4352280068223549
+Barcelona,Real Madrid,good,what a game bro,0.4404,0.0,Real Madrid,0.5169605585252917
+Barcelona,Barcelona,good,good,0.4404,0.4404,Barcelona,0.43406121609855425
+Barcelona,Barcelona,good,good,0.4404,0.4404,Barcelona,0.43406121609855425
+Barcelona,Barcelona,good,good,0.4404,0.4404,Barcelona,0.43406121609855425
+Barcelona,Barcelona,good,good,0.4404,0.4404,Barcelona,0.43406121609855425
+Barcelona,Barcelona,good,good,0.4404,0.4404,Barcelona,0.43406121609855425
+Barcelona,Barcelona,good,good,0.4404,0.4404,Barcelona,0.43406121609855425
+Barcelona,Barcelona,good,good,0.4404,0.4404,Barcelona,0.43406121609855425
+Barcelona,Barcelona,good,good,0.4404,0.4404,Barcelona,0.43406121609855425
+Barcelona,Barcelona,good,good,0.4404,0.4404,Barcelona,0.43406121609855425
+Barcelona,Barcelona,good,best,0.4404,0.6369,Barcelona,0.43358309744048845
+Barcelona,Barcelona,good,good,0.4404,0.4404,Barcelona,0.43406121609855425
+Barcelona,Barcelona,best,best,0.6369,0.6369,Barcelona,0.43567043223279156
+Barcelona,Barcelona,best,best,0.6369,0.6369,Barcelona,0.43567043223279156
+Barcelona,Barcelona,Good,best,0.4404,0.6369,Barcelona,0.43358309744048845
+Barcelona,Barcelona,good,good,0.4404,0.4404,Barcelona,0.43406121609855425
+Barcelona,Barcelona,goood,,0.0,0.0,Barcelona,0.43000007349489394
+Barcelona,Barcelona,goood,,0.0,0.0,Barcelona,0.43000007349489394
+Barcelona,Barcelona,Good game,no way,0.4404,-0.296,Barcelona,0.43514357684303057
+Alaves,Almeria,Good game,no way,0.4404,-0.296,Draw,0.8398944646922474
+Alaves,Almeria,Good game,no way,0.4404,-0.296,Draw,0.8398944646922474
+Alaves,Cadiz,Good game,no way,0.4404,-0.296,Draw,0.6994860841401479
+Alaves,Real Madrid,Good game,no way,0.4404,-0.296,Real Madrid,0.755588561296463
+Alaves,Celta Vigo,Good game,no way,0.4404,-0.296,Draw,0.6270635814555299
+Alaves,Elche,Good game,no way,0.4404,-0.296,Draw,0.7696407912546269
+Alaves,Levante,Good game,no way,0.4404,-0.296,Draw,0.6996435222434977
+Oviedo,Levante,Good game,no way,0.4404,-0.296,Draw,0.8419901436656994
+Mallorca,Levante,Good game,no way,0.4404,-0.296,Draw,0.6341894180314923
+Rayo Vallecano,Levante,Good game,no way,0.4404,-0.296,Draw,0.7012356368025116
+Rayo Vallecano,Levante,Good game,not good game,0.4404,-0.3412,Draw,0.7014345971067718
+Rayo Vallecano,Sevilla,Good,not good game,0.4404,-0.3412,Draw,0.6841252151723762
+Real Betis,Sevilla,i wish they lose,i wish they win,0.0,0.7579,Draw,0.5402826682245578
+Almeria,Alaves,wow game,bad player,0.5859,-0.5423,Draw,0.4597688750942554
+Celta Vigo,Alaves,wow game,bad player,0.5859,-0.5423,Draw,0.46833016808563865
+Celta Vigo,Barcelona,wow game,bad player,0.5859,-0.5423,Barcelona,0.724930527989932
+Celta Vigo,Elche,wow game,bad player,0.5859,-0.5423,Draw,0.3675062476608923
+Celta Vigo,Athletic Club,wow game,bad player,0.5859,-0.5423,Athletic Club,0.6141620641032998
+Alaves,Real Madrid,What a performance! The teamwork are incredible,worst players !!!!,0.0,-0.7405,Real Madrid,0.9069767684237067
+Almeria,Elche,bad performace in last match,Good players,-0.5423,0.4404,Draw,0.4827533612787707
+Almeria,Elche,bad performace in last match,Good players,-0.5423,0.4404,Draw,0.4827533612787707
+Barcelona,Real Madrid,what a game bro!!!!,OMG BROOOOO!!!!!!!,0.0,0.0,Real Madrid,0.7549072412953798
+Barcelona,Real Madrid,good,bad,0.4404,-0.5423,Real Madrid,0.7548935918318103
+Celta Vigo,Eibar,players are in the form,slow pace,0.0,0.0,Draw,0.5124519760302143
+Celta Vigo,Alaves,players are in the form,slow pace,0.0,0.0,Draw,0.45948962704083834
+Barcelona,Real Madrid,gjh,,0.0,0.0,Real Madrid,0.7549072412953798
+Barcelona,Real Madrid,Wow what a game !!!!!,no good Playerss,0.7156,0.1779,Real Madrid,0.7549145130621264
+Barcelona,Real Madrid,what a game bro!!!,bad player they have,0.0,-0.5423,Real Madrid,0.7548918831651954
